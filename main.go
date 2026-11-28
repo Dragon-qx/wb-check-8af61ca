@@ -9,7 +9,7 @@ import (
 	"time"
 )
 
-const releaseMarker = "probe-baseline"
+const releaseMarker = "probe-accepted-8af61ca"
 
 func ready(w http.ResponseWriter, r *http.Request) {
 	if r.Method != http.MethodGet && r.Method != http.MethodHead {
